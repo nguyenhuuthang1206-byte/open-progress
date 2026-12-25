@@ -8,6 +8,7 @@
     "topic": "Science",
     "date": "2026-12-23",
     "curated": true,
-    "note": "The rover surpassed the operating time of every other mission on the Martian surface. JPL explains the milestone and what the rover is doing now."
+    "note": "The rover surpassed the operating time of every other mission on the Martian surface. JPL explains the milestone and what the rover is doing now.",
+    "dedupe_pattern": "\\bcuriosity\\b.*\\blongest.operating\\b"
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T16:42:05+00:00",
+  "updated": "2026-12-25T16:42:58+00:00",
   "available": [
     "Natural England",
     "UK Environment Agency",
@@ -38,16 +38,6 @@
       "region": "World",
       "topic": "Health",
       "date": "2026-12-24",
-      "curated": false
-    },
-    {
-      "id": "7980afe341d9",
-      "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-      "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-      "source": "NASA",
-      "region": "Space",
-      "topic": "Science",
-      "date": "2026-12-23",
       "curated": false
     },
     {

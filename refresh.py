@@ -79,10 +79,14 @@ def refresh():
     discovered = {story["url"]: story for _, items, _ in batches for story in items}
     prior = {story["url"]: story for story in previous["stories"] if not story["curated"]}
     seen_titles = {" ".join(story["title"].casefold().split()) for story in curated}
-    stories = list(curated)
+    stories = [{key: value for key, value in story.items() if key != "dedupe_pattern"}
+               for story in curated]
     for story in sorted((prior | discovered).values(), key=lambda item: (item["date"], not item["curated"]), reverse=True):
         title = " ".join(story["title"].casefold().split())
-        if title not in seen_titles and story["url"] not in {item["url"] for item in curated}:
+        duplicate_pick = any(story["url"] == item["url"] or
+                             re.search(item.get("dedupe_pattern", r"(?!)"), title, re.I)
+                             for item in curated)
+        if title not in seen_titles and not duplicate_pick:
             stories.append(story)
             seen_titles.add(title)
     payload = {"updated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
