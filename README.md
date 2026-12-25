@@ -8,7 +8,7 @@ A no-account positive news digest built for [POIDH bounty #1627](https://poidh.x
 
 A GitHub Actions job runs daily and does four things:
 
-1. `refresh.py` reads ten public RSS and Atom feeds. Seven general newsrooms and agencies must match a rule for a finished outcome. Three good-news publishers skip that rule and are screened for round-ups, promotions and similar filler.
+1. `refresh.py` reads nine public RSS and Atom feeds. Six general newsrooms and agencies must match a rule for a finished outcome. Three good-news publishers skip that rule and are screened for round-ups, promotions and similar filler.
 2. It accepts HTTPS links on each publisher's own hosts, removes repeats, and opens every source link. A story is dropped if its source returns 404 or 410.
 3. It carries over the published edition, up to 200 stories, so a story stays after it leaves its feed and one feed outage does not empty the page.
 4. `build_pages.py` gives each story its own page and Open Graph image under `/s/<id>/`.

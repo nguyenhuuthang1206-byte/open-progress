@@ -21,7 +21,6 @@ SOURCES = [
     ("UK Environment Agency", "Europe", ("www.gov.uk",), "https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=environment-agency", "strict"),
     ("NASA", "Space", ("www.nasa.gov", "science.nasa.gov"), "https://www.nasa.gov/news-release/feed/", "strict"),
     ("NOAA", "Americas", ("www.noaa.gov",), "https://www.noaa.gov/rss.xml", "strict"),
-    ("United Nations", "World", ("www.un.org", "news.un.org"), "https://www.un.org/sustainabledevelopment/feed/", "strict"),
     ("WHO Africa", "Africa", ("www.afro.who.int",), "https://www.afro.who.int/rss/featured-news.xml", "strict"),
     ("Mongabay", "World", ("news.mongabay.com",), "https://news.mongabay.com/feed/?post_type=post&feedtype=bulletpoints&topic=conservation-solutions", "strict"),
     ("Good News Network", "World", ("www.goodnewsnetwork.org",), "https://www.goodnewsnetwork.org/feed/", "desk"),
@@ -68,9 +67,6 @@ def get_story(node, source, region, hosts, mode):
     title = " ".join(unescape(node.findtext("{*}title", default="")).split())
     link = node.find("{*}link")
     url = (link.get("href") or link.text or "").strip() if link is not None else ""
-    guid = (node.findtext("{*}guid") or "").strip()
-    if "/feed/view/" in url and guid.startswith("https://"):
-        url = guid  # UN syndication links are not reader pages; the guid is.
     target = urlsplit(url)
     if target.scheme != "https" or target.hostname not in hosts or BLOCK.search(title):
         return None
@@ -118,7 +114,8 @@ def refresh():
     if not available:
         raise SystemExit("No feed reachable. The existing digest was kept.")
     discovered = {story["url"]: story for _, items, _ in batches for story in items[:PER_SOURCE]}
-    prior = {story["url"]: story for story in previous["stories"] if not story["curated"]}
+    prior = {story["url"]: story for story in previous["stories"]
+             if not story["curated"] and story["source"] in {source[0] for source in SOURCES}}
     seen_titles = {" ".join(story["title"].casefold().split()) for story in curated}
     picks = [{key: value for key, value in story.items() if key != "dedupe_pattern"}
              for story in curated]
