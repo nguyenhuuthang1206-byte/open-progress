@@ -1,24 +1,58 @@
 {
-  "updated": "2026-12-25T16:42:58+00:00",
+  "updated": "2026-12-25T16:59:35+00:00",
   "available": [
     "Natural England",
     "UK Environment Agency",
     "NASA",
     "NOAA",
-    "United Nations"
+    "United Nations",
+    "WHO Africa",
+    "Mongabay",
+    "Good News Network",
+    "Reasons to be Cheerful",
+    "Good Good Good"
   ],
-  "sourceCount": 5,
+  "sourceCount": 10,
   "stories": [
     {
-      "id": "curiosity-record",
-      "title": "Curiosity sets a new longevity record on Mars",
-      "url": "https://www.jpl.nasa.gov/news/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-      "source": "NASA Jet Propulsion Laboratory",
-      "region": "Space",
-      "topic": "Science",
-      "date": "2026-12-23",
-      "curated": true,
-      "note": "The rover surpassed the operating time of every other mission on the Martian surface. JPL explains the milestone and what the rover is doing now."
+      "id": "5190aa85661c",
+      "title": "Giant dung beetles help chimpanzees regenerate rainforests",
+      "url": "https://news.mongabay.com/short-article/2026/12/giant-dung-beetles-help-chimpanzees-regenerate-rainforests/",
+      "source": "Mongabay",
+      "region": "World",
+      "topic": "Nature",
+      "date": "2026-12-25",
+      "curated": false
+    },
+    {
+      "id": "a9441ef92364",
+      "title": "Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria",
+      "url": "https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/",
+      "source": "Good News Network",
+      "region": "Asia",
+      "topic": "Health",
+      "date": "2026-12-25",
+      "curated": false
+    },
+    {
+      "id": "c66e9ff80cab",
+      "title": "17-Year-Old ‘Sock Kid’ Collects and Donates More than 20,000 Winter Items Over 10 Years",
+      "url": "https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/",
+      "source": "Good News Network",
+      "region": "World",
+      "topic": "People",
+      "date": "2026-12-25",
+      "curated": false
+    },
+    {
+      "id": "428479acd3b6",
+      "title": "‘Christmas Miracle’ Arrives as Viral Video Helps 81-Year-Old Finally Retire",
+      "url": "https://www.goodnewsnetwork.org/christmas-miracle-81-year-old-retire/",
+      "source": "Good News Network",
+      "region": "World",
+      "topic": "People",
+      "date": "2026-12-25",
+      "curated": false
     },
     {
       "id": "b9b3ff398dca",
@@ -31,23 +65,214 @@
       "curated": false
     },
     {
-      "id": "67a0507a5164",
-      "title": "War-torn Sudan launches polio vaccine drive in 12 states",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169070",
-      "source": "United Nations",
+      "id": "04450396754a",
+      "title": "Green-Thumbed Coder Builds App for Locating Nearby Ancient Trees That Are ‘Worth a Detour’",
+      "url": "https://www.goodnewsnetwork.org/green-thumbed-coder-builds-app-for-locating-nearby-ancient-trees-that-are-worth-a-detour/",
+      "source": "Good News Network",
+      "region": "World",
+      "topic": "Nature",
+      "date": "2026-12-24",
+      "curated": false
+    },
+    {
+      "id": "62b2959deaa2",
+      "title": "Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River",
+      "url": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/",
+      "source": "Good News Network",
+      "region": "Asia",
+      "topic": "Nature",
+      "date": "2026-12-24",
+      "curated": false
+    },
+    {
+      "id": "bba4d7c984b5",
+      "title": "Three Inmates Rush Into Burning Home to Rescue 2 Children and Their Grandmother",
+      "url": "https://www.goodnewsnetwork.org/kentucky-inmates-rescue-children-grandmother-burning-home/",
+      "source": "Good News Network",
+      "region": "World",
+      "topic": "People",
+      "date": "2026-12-24",
+      "curated": false
+    },
+    {
+      "id": "5e39f0c14fac",
+      "title": "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
+      "url": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
+      "source": "Good News Network",
       "region": "World",
       "topic": "Health",
       "date": "2026-12-24",
       "curated": false
     },
     {
-      "id": "412f25abfb00",
-      "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169060",
-      "source": "United Nations",
+      "id": "curiosity-record",
+      "title": "Curiosity sets a new longevity record on Mars",
+      "url": "https://www.jpl.nasa.gov/news/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+      "source": "NASA Jet Propulsion Laboratory",
+      "region": "Space",
+      "topic": "Science",
+      "date": "2026-12-23",
+      "curated": true,
+      "note": "The rover surpassed the operating time of every other mission on the Martian surface. JPL explains the milestone and what the rover is doing now."
+    },
+    {
+      "id": "43398ad98005",
+      "title": "Man Spent 7 Years Picking up Plastic on Portugal’s Coastline–1.6 Tons and a Million Cigarettes",
+      "url": "https://www.goodnewsnetwork.org/man-spent-7-years-picking-up-plastic-on-portugals-coastline-1-6-tons-and-a-million-cigarettes/",
+      "source": "Good News Network",
+      "region": "Europe",
+      "topic": "Nature",
+      "date": "2026-12-23",
+      "curated": false
+    },
+    {
+      "id": "5155d07bcda5",
+      "title": "His Grandfather Represented MLK. Now This Judge Is Going Viral for Freeing a Wrongfully Convicted Man",
+      "url": "https://www.goodnewsnetwork.org/his-grandfather-represented-mlk-now-this-judge-is-going-viral-for-freeing-a-wrongfully-convicted-man/",
+      "source": "Good News Network",
+      "region": "World",
+      "topic": "People",
+      "date": "2026-12-23",
+      "curated": false
+    },
+    {
+      "id": "a91ec1c6b7f7",
+      "title": "Santa Still Reaches the Most Remote Places on Earth Thanks to the Longest-Running Humanitarian Mission",
+      "url": "https://www.goodnewsnetwork.org/operation-christmas-drop-record-300-bundles-remote-pacific-islands/",
+      "source": "Good News Network",
+      "region": "World",
+      "topic": "People",
+      "date": "2026-12-23",
+      "curated": false
+    },
+    {
+      "id": "43e6d1b0ccc3",
+      "title": "102-Year-Old ‘Mimmie’ Has Hand-Stitched About 129 Christmas Ornaments for Her 9 Great-Grandchildren",
+      "url": "https://www.goodnewsnetwork.org/102-year-old-mimmie-129-christmas-ornaments-great-grandchildren/",
+      "source": "Good News Network",
+      "region": "World",
+      "topic": "People",
+      "date": "2026-12-23",
+      "curated": false
+    },
+    {
+      "id": "35d8f55e5d3a",
+      "title": "Largest Wind Farm in the World Starts Powering 1 Million UK Homes",
+      "url": "https://www.goodnewsnetwork.org/largest-wind-farm-in-the-world-starts-powering-1-million-uk-homes/",
+      "source": "Good News Network",
+      "region": "Europe",
+      "topic": "People",
+      "date": "2026-12-23",
+      "curated": false
+    },
+    {
+      "id": "6fce98a4af64",
+      "title": "When Deaf children meet Santa Claus, they typically get a smile and a thumbs-up. This Santa signed back",
+      "url": "https://www.goodgoodgood.co/articles/deaf-santa-claus-frederick-maryland",
+      "source": "Good Good Good",
       "region": "World",
       "topic": "Health",
       "date": "2026-12-23",
+      "curated": false
+    },
+    {
+      "id": "231503f1f971",
+      "title": "How Bogotá Took Back Its Streets With Paint and Plants",
+      "url": "https://reasonstobecheerful.world/bogota-barrios-vitales/",
+      "source": "Reasons to be Cheerful",
+      "region": "Americas",
+      "topic": "Nature",
+      "date": "2026-12-21",
+      "curated": false
+    },
+    {
+      "id": "13382261161f",
+      "title": "A potluck brought 500 New Yorkers together around one table. Now more than 80,000 neighbors have taken part",
+      "url": "https://www.goodgoodgood.co/articles/the-longest-table-community-potluck-nonprofit",
+      "source": "Good Good Good",
+      "region": "Americas",
+      "topic": "People",
+      "date": "2026-12-21",
+      "curated": false
+    },
+    {
+      "id": "4ff90547f2db",
+      "title": "Indonesian residents win landmark Supreme Court ruling over haze-causing fires",
+      "url": "https://news.mongabay.com/2026/12/indonesian-residents-win-landmark-supreme-court-ruling-over-haze-causing-fires/",
+      "source": "Mongabay",
+      "region": "Asia",
+      "topic": "Nature",
+      "date": "2026-12-18",
+      "curated": false
+    },
+    {
+      "id": "820d34554b3f",
+      "title": "Rohingya refugees in Bangladesh use traditional agroforestry to restore degraded landscapes",
+      "url": "https://news.mongabay.com/short-article/2026/12/rohingya-refugees-in-bangladesh-use-traditional-agroforestry-to-restore-degraded-landscapes/",
+      "source": "Mongabay",
+      "region": "Asia",
+      "topic": "Nature",
+      "date": "2026-12-18",
+      "curated": false
+    },
+    {
+      "id": "ae257c613842",
+      "title": "The Traveling Museum of Palestinian Nature",
+      "url": "https://reasonstobecheerful.world/traveling-museum-of-palestinian-nature/",
+      "source": "Reasons to be Cheerful",
+      "region": "Asia",
+      "topic": "Nature",
+      "date": "2026-12-18",
+      "curated": false
+    },
+    {
+      "id": "6e66ae841e7a",
+      "title": "After family estrangement, there is profound joy in ‘chosen family’",
+      "url": "https://www.goodgoodgood.co/articles/estrangement-chosen-family-guest-essay",
+      "source": "Good Good Good",
+      "region": "World",
+      "topic": "People",
+      "date": "2026-12-18",
+      "curated": false
+    },
+    {
+      "id": "1a92906af977",
+      "title": "Shelter dog outlives cancer prognosis by 7 years: ‘Proof that a diagnosis doesn’t define a pet’s future’",
+      "url": "https://www.goodgoodgood.co/articles/shelter-dog-gibson-best-friends-animal-society",
+      "source": "Good Good Good",
+      "region": "World",
+      "topic": "Health",
+      "date": "2026-12-18",
+      "curated": false
+    },
+    {
+      "id": "0af07a157cc2",
+      "title": "Nature Has Been Talking All Along. We’re Finally Learning to Listen.",
+      "url": "https://reasonstobecheerful.world/finally-learning-to-listen-to-nature-soundscapes/",
+      "source": "Reasons to be Cheerful",
+      "region": "World",
+      "topic": "Nature",
+      "date": "2026-12-17",
+      "curated": false
+    },
+    {
+      "id": "40acd16c6383",
+      "title": "New study finds that nearly 84 million Americans volunteered last year — a 24-year high",
+      "url": "https://www.goodgoodgood.co/articles/new-study-points-of-light-volunteering-rates",
+      "source": "Good Good Good",
+      "region": "Americas",
+      "topic": "Science",
+      "date": "2026-12-17",
+      "curated": false
+    },
+    {
+      "id": "d69b33b8c4a8",
+      "title": "The largest salmon restoration project in history provided a ‘step-by-step’ guide for the future of conservation",
+      "url": "https://www.goodgoodgood.co/articles/undam-the-klamath-river-restoration-project",
+      "source": "Good Good Good",
+      "region": "World",
+      "topic": "Nature",
+      "date": "2026-12-17",
       "curated": false
     },
     {
@@ -71,13 +296,33 @@
       "curated": false
     },
     {
-      "id": "b0d5f310335a",
-      "title": "Bhutan certified malaria-free by WHO",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169011",
-      "source": "United Nations",
+      "id": "22fc568ee805",
+      "title": "A kangaroo escaped the illegal pet trade in Canada. Wildlife experts gave him a new start on 1,400 acres",
+      "url": "https://www.goodgoodgood.co/articles/runaway-kangaroo-canada-texas-pierre",
+      "source": "Good Good Good",
+      "region": "Americas",
+      "topic": "Nature",
+      "date": "2026-12-16",
+      "curated": false
+    },
+    {
+      "id": "b5d0d4dbf570",
+      "title": "This Apple Award-winning app creates ‘real-life subtitles.’ The inventor was inspired by her own hearing loss",
+      "url": "https://www.goodgoodgood.co/articles/apple-app-store-hearing-buddy-awards",
+      "source": "Good Good Good",
       "region": "World",
       "topic": "Health",
-      "date": "2026-12-16",
+      "date": "2026-12-15",
+      "curated": false
+    },
+    {
+      "id": "60583b65e855",
+      "title": "Why Teachers Are Bringing Food Into Classrooms",
+      "url": "https://reasonstobecheerful.world/why-teachers-are-bringing-food-into-classrooms/",
+      "source": "Reasons to be Cheerful",
+      "region": "World",
+      "topic": "People",
+      "date": "2026-12-14",
       "curated": false
     },
     {
@@ -91,6 +336,66 @@
       "curated": false
     },
     {
+      "id": "7068cafddba8",
+      "title": "How Himalayan Homes Stay Toasty Without Heaters",
+      "url": "https://reasonstobecheerful.world/passive-solar-heating-ladakh/",
+      "source": "Reasons to be Cheerful",
+      "region": "Asia",
+      "topic": "People",
+      "date": "2026-12-11",
+      "curated": false
+    },
+    {
+      "id": "64d95e17ef74",
+      "title": "This new app brings back the magic of voicemails, with strangers leaving uplifting messages for anyone who needs it",
+      "url": "https://www.goodgoodgood.co/articles/after-the-beep-anonymous-voice-mail-kindness",
+      "source": "Good Good Good",
+      "region": "World",
+      "topic": "Science",
+      "date": "2026-12-11",
+      "curated": false
+    },
+    {
+      "id": "cb678b549719",
+      "title": "Montana’s Speedy New Path to In-Demand Jobs",
+      "url": "https://reasonstobecheerful.world/montana-college-microcredentials/",
+      "source": "Reasons to be Cheerful",
+      "region": "Americas",
+      "topic": "People",
+      "date": "2026-12-10",
+      "curated": false
+    },
+    {
+      "id": "b50899b98b12",
+      "title": "One small dog sparked an animal welfare movement in Brazil: ‘He was the city’s superhero’",
+      "url": "https://www.goodgoodgood.co/articles/brazil-i-brake-for-animals-campaign",
+      "source": "Good Good Good",
+      "region": "Americas",
+      "topic": "Nature",
+      "date": "2026-12-10",
+      "curated": false
+    },
+    {
+      "id": "2213ef947e34",
+      "title": "These children’s hospitals have something unexpected: Radio stations run by kids",
+      "url": "https://www.goodgoodgood.co/articles/mckenna-grace-hunger-games-childrens-hospital",
+      "source": "Good Good Good",
+      "region": "World",
+      "topic": "People",
+      "date": "2026-12-10",
+      "curated": false
+    },
+    {
+      "id": "813f77a905b7",
+      "title": "Electric vehicles are now outselling gasoline cars in Europe",
+      "url": "https://www.goodgoodgood.co/articles/electric-vehicles-outselling-gas-europe",
+      "source": "Good Good Good",
+      "region": "Europe",
+      "topic": "People",
+      "date": "2026-12-10",
+      "curated": false
+    },
+    {
       "id": "f5ad7c6f648a",
       "title": "Lifeline for native crayfish as facility helps expand populations",
       "url": "https://www.gov.uk/government/news/lifeline-for-native-crayfish-as-facility-helps-expand-populations",
@@ -98,6 +403,26 @@
       "region": "Europe",
       "topic": "Nature",
       "date": "2026-12-03",
+      "curated": false
+    },
+    {
+      "id": "980f7fe66407",
+      "title": "Chile’s Darwin’s rheas make a comeback through a women-led rewilding effort",
+      "url": "https://news.mongabay.com/short-article/2026/12/chiles-darwins-rheas-make-a-comeback-through-a-women-led-rewilding-effort/",
+      "source": "Mongabay",
+      "region": "Americas",
+      "topic": "Nature",
+      "date": "2026-12-01",
+      "curated": false
+    },
+    {
+      "id": "8ec20459431e",
+      "title": "Refugee families use agroforestry to restore degraded landscape in Bangladesh camp",
+      "url": "https://news.mongabay.com/2026/11/refugee-families-use-agroforestry-to-restore-degraded-landscape-in-bangladesh-camp/",
+      "source": "Mongabay",
+      "region": "Asia",
+      "topic": "Nature",
+      "date": "2026-11-27",
       "curated": false
     }
   ]

@@ -21,12 +21,20 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      - name: Carry over the published edition
+        run: |
+          if curl -fsSL --max-time 20 https://nguyenhuuthang1206-byte.github.io/open-progress/stories.json -o live.json \
+            && python3 -c "import json; assert json.load(open('live.json'))['stories']"; then mv live.json stories.json; else rm -f live.json; fi
       - name: Refresh public news
         run: python3 refresh.py || test -s stories.json
+      - name: Install image tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-dejavu-core python3-pil
       - name: Stage static site
         run: |
           mkdir public
           cp index.html style.css app.js stories.json og.png public/
+          python3 build_pages.py public
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public

@@ -7,6 +7,8 @@
   <meta property="og:title" content="Open Progress · Good news, with sources">
   <meta property="og:description" content="Real progress you can trace back to its source. Built for POIDH bounty #1627.">
   <meta property="og:image" content="https://nguyenhuuthang1206-byte.github.io/open-progress/og.png">
+  <meta property="og:url" content="https://nguyenhuuthang1206-byte.github.io/open-progress/">
+  <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
   <title>Open Progress</title>
   <link rel="stylesheet" href="style.css">
@@ -16,14 +18,14 @@
   <a class="skip" href="#digest">Skip to stories</a>
   <header class="masthead wrap">
     <a class="wordmark" href="./"><span class="brand-dot" aria-hidden="true"></span> Open Progress</a>
-    <a href="#method">How stories get here</a>
+    <nav aria-label="Page"><a href="#suggest">Suggest a story</a> <a href="#method">How it works</a></nav>
   </header>
   <main>
     <section class="intro wrap" aria-labelledby="page-title">
       <div>
         <p class="eyebrow">THE GOOD NEWS DIGEST</p>
         <h1 id="page-title">Good news,<br><em>with sources.</em></h1>
-        <p class="lede">Discover real progress in nature, health, and science. Every story takes you to its original publisher.</p>
+        <p class="lede">Real progress in nature, health, science and everyday kindness. Every story links to the people who reported it.</p>
         <a class="primary" href="#digest">Browse the digest <span aria-hidden="true">↓</span></a>
       </div>
       <aside id="featured" class="feature" aria-label="Featured story"></aside>
@@ -40,11 +42,16 @@
       </div>
       <p id="status" class="small" role="status"></p>
       <div id="stories" class="stories"></div>
+      <button id="more" class="more" type="button" hidden>Show more stories</button>
     </section>
     <section id="method" class="method wrap" aria-labelledby="method-title">
       <p class="eyebrow">EDITORIAL METHOD</p>
       <h2 id="method-title">Follow the evidence.</h2>
-      <p>Our feed checks institutional publishers every day. Narrow headline rules look for reported outcomes, such as a completed reserve or a disease milestone. An automated match is a lead, so read the source for scope and context. If a feed goes offline, the previous edition stays available.</p>
+      <p>Ten public feeds are checked every day. Seven are general newsrooms and agencies, so a headline only gets in if it reports a finished outcome: a reserve opened, a species returned, a disease ended. The other three publish good news by design, so we screen out their round-ups, annual reports and promotions.</p>
+      <p>Every source link is opened before publishing, and a story whose original has disappeared is removed. A match is a lead, not a fact-check, so read the source for the full picture.</p>
+      <h3 id="suggest">Seen something good?</h3>
+      <p>Send the original link and what changed. Suggestions are reviewed before they become editor picks. You need a free GitHub account to send one, but never to read.</p>
+      <p><a class="primary" href="https://github.com/nguyenhuuthang1206-byte/open-progress/issues/new?title=Story%20suggestion&amp;body=Link%20to%20the%20original%20report%3A%0A%0AWhat%20got%20better%2C%20and%20for%20whom%3F%0A">Suggest a story ↗</a></p>
       <p><a href="https://github.com/nguyenhuuthang1206-byte/open-progress">Inspect the sources and rules ↗</a> <a href="https://poidh.xyz/base/bounty/1627">POIDH bounty #1627 ↗</a></p>
     </section>
   </main>

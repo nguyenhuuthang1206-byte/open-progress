@@ -3,6 +3,9 @@ const topic = $('topic');
 const region = $('region');
 const status = $('status');
 const digest = $('stories');
+const more = $('more');
+const PAGE = 18;
+let shown = PAGE;
 let current;
 
 function make(tag, text, className) {
@@ -28,7 +31,11 @@ function setOptions(select, options) {
 }
 
 function renderFeatured() {
-  const story = current.stories.find((entry) => entry.curated) || current.stories[0];
+  // An editor pick leads while it is fresh; otherwise the lead rotates daily.
+  const newest = Date.parse(current.stories[0]?.date);
+  const day = Math.floor(Date.now() / 864e5);
+  const story = current.stories.find((entry) => entry.curated && newest - Date.parse(entry.date) <= 3 * 864e5)
+    || current.stories[day % Math.min(6, current.stories.length)];
   const feature = $('featured');
   feature.replaceChildren();
   if (!story) return;
@@ -43,27 +50,30 @@ function renderStories() {
     ? matches.length + (matches.length === 1 ? ' story' : ' stories')
     : 'No stories match both filters. Try a different topic or region.';
   digest.replaceChildren();
-  for (const story of matches) {
+  more.hidden = matches.length <= shown;
+  for (const story of matches.slice(0, shown)) {
     const card = make('article', '', 'card');
     card.id = 'story-' + story.id;
-    const tags = [story.region, story.topic, story.curated ? 'Editor pick' : 'Feed match'];
+    const tags = [story.region, story.topic, ...(story.curated ? ['Editor pick'] : [])];
     const actions = make('div', '', 'actions');
     const share = make('button', 'Copy link');
     share.type = 'button';
     share.setAttribute('aria-label', 'Copy link to ' + story.title);
     share.addEventListener('click', async () => {
-      const deepLink = new URL(location.href);
-      deepLink.hash = card.id;
+      const deepLink = new URL('s/' + story.id + '/', new URL('./', location.href));
       try {
         await navigator.clipboard.writeText(deepLink.href);
         status.textContent = 'Story link copied.';
       } catch {
-        location.hash = card.id;
-        status.textContent = 'Story link selected in the address bar.';
+        location.href = deepLink.href;
       }
     });
+    const heading = make('h3');
+    const open = make('a', story.title);
+    open.href = 's/' + story.id + '/';
+    heading.append(open);
     actions.append(sourceLink(story, story.source + ' ↗'), share);
-    card.append(make('p', tags.join(' / '), 'eyebrow'), make('h3', story.title),
+    card.append(make('p', tags.join(' / '), 'eyebrow'), heading,
       make('p', new Intl.DateTimeFormat('en', {dateStyle:'medium',timeZone:'UTC'})
         .format(new Date(story.date + 'T00:00:00Z')), 'small'), actions);
     digest.append(card);
@@ -85,6 +95,7 @@ async function load() {
     setOptions(region, [...new Set(current.stories.map((story) => story.region))]);
     renderFeatured();
     renderStories();
+    if (location.hash.startsWith('#story-')) { shown = Infinity; renderStories(); }
     if (location.hash.startsWith('#story-')) $(location.hash.slice(1))?.scrollIntoView();
   } catch {
     status.textContent = current ? 'Could not check for updates. The current edition remains visible.'
@@ -93,7 +104,12 @@ async function load() {
     $('reload').disabled = false;
   }
 }
-topic.addEventListener('change', renderStories);
-region.addEventListener('change', renderStories);
+for (const select of [topic, region]) select.addEventListener('change', () => { shown = PAGE; renderStories(); });
+more.addEventListener('click', () => {
+  const next = shown;
+  shown += PAGE;
+  renderStories();
+  digest.children[next]?.querySelector('a').focus();
+});
 $('reload').addEventListener('click', load);
 load();
