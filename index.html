@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A quieter feed of real progress, with an original source for every story.">
+  <meta property="og:title" content="Open Progress · Good news, with sources">
+  <meta property="og:description" content="Real progress you can trace back to its source. Built for POIDH bounty #1627.">
+  <meta property="og:image" content="https://nguyenhuuthang1206-byte.github.io/open-progress/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Open Progress</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#digest">Skip to stories</a>
+  <header class="masthead wrap">
+    <a class="wordmark" href="./"><span class="brand-dot" aria-hidden="true"></span> Open Progress</a>
+    <a href="#method">How stories get here</a>
+  </header>
+  <main>
+    <section class="intro wrap" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow">THE GOOD NEWS DIGEST</p>
+        <h1 id="page-title">Good news,<br><em>with sources.</em></h1>
+        <p class="lede">Discover real progress in nature, health, and science. Every story takes you to its original publisher.</p>
+        <a class="primary" href="#digest">Browse the digest <span aria-hidden="true">↓</span></a>
+      </div>
+      <aside id="featured" class="feature" aria-label="Featured story"></aside>
+    </section>
+    <section id="digest" class="digest wrap" aria-labelledby="digest-title">
+      <div class="section-head">
+        <div><p class="eyebrow">EXPLORE</p><h2 id="digest-title">The digest</h2></div>
+        <p id="freshness" class="small">Reading the latest edition…</p>
+      </div>
+      <div class="filters">
+        <label>Topic <select id="topic"><option value="">All topics</option></select></label>
+        <label>Region <select id="region"><option value="">All regions</option></select></label>
+        <button id="reload" type="button">Check for updates <span aria-hidden="true">↻</span></button>
+      </div>
+      <p id="status" class="small" role="status"></p>
+      <div id="stories" class="stories"></div>
+    </section>
+    <section id="method" class="method wrap" aria-labelledby="method-title">
+      <p class="eyebrow">EDITORIAL METHOD</p>
+      <h2 id="method-title">Follow the evidence.</h2>
+      <p>Our feed checks institutional publishers every day. Narrow headline rules look for reported outcomes, such as a completed reserve or a disease milestone. An automated match is a lead, so read the source for scope and context. If a feed goes offline, the previous edition stays available.</p>
+      <p><a href="https://github.com/nguyenhuuthang1206-byte/open-progress">Inspect the sources and rules ↗</a> <a href="https://poidh.xyz/base/bounty/1627">POIDH bounty #1627 ↗</a></p>
+    </section>
+  </main>
+  <footer class="wrap">Open Progress · Links to original reporting</footer>
+  <noscript><p class="wrap">Read the <a href="stories.json">current edition</a> directly.</p></noscript>
+</body>
+</html>

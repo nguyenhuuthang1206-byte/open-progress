@@ -1,0 +1,114 @@
+{
+  "updated": "2026-12-25T16:42:05+00:00",
+  "available": [
+    "Natural England",
+    "UK Environment Agency",
+    "NASA",
+    "NOAA",
+    "United Nations"
+  ],
+  "sourceCount": 5,
+  "stories": [
+    {
+      "id": "curiosity-record",
+      "title": "Curiosity sets a new longevity record on Mars",
+      "url": "https://www.jpl.nasa.gov/news/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+      "source": "NASA Jet Propulsion Laboratory",
+      "region": "Space",
+      "topic": "Science",
+      "date": "2026-12-23",
+      "curated": true,
+      "note": "The rover surpassed the operating time of every other mission on the Martian surface. JPL explains the milestone and what the rover is doing now."
+    },
+    {
+      "id": "b9b3ff398dca",
+      "title": "Environment Agency investigations net £1.3 million for river work",
+      "url": "https://www.gov.uk/government/news/environment-agency-investigations-net-13-million-for-river-work",
+      "source": "UK Environment Agency",
+      "region": "Europe",
+      "topic": "Nature",
+      "date": "2026-12-24",
+      "curated": false
+    },
+    {
+      "id": "67a0507a5164",
+      "title": "War-torn Sudan launches polio vaccine drive in 12 states",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169070",
+      "source": "United Nations",
+      "region": "World",
+      "topic": "Health",
+      "date": "2026-12-24",
+      "curated": false
+    },
+    {
+      "id": "7980afe341d9",
+      "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+      "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+      "source": "NASA",
+      "region": "Space",
+      "topic": "Science",
+      "date": "2026-12-23",
+      "curated": false
+    },
+    {
+      "id": "412f25abfb00",
+      "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169060",
+      "source": "United Nations",
+      "region": "World",
+      "topic": "Health",
+      "date": "2026-12-23",
+      "curated": false
+    },
+    {
+      "id": "04c477a05bb6",
+      "title": "Norfolk path completed as final 37-mile stretch opens for walkers",
+      "url": "https://www.gov.uk/government/news/norfolk-path-completed-as-final-37-mile-stretch-opens-for-walkers",
+      "source": "Natural England",
+      "region": "Europe",
+      "topic": "Nature",
+      "date": "2026-12-16",
+      "curated": false
+    },
+    {
+      "id": "adbc6d148491",
+      "title": "New “Super” Nature Reserve opens in ‘Bunyan’s Backyard’",
+      "url": "https://www.gov.uk/government/news/new-super-nature-reserve-opens-in-bunyans-backyard",
+      "source": "Natural England",
+      "region": "Europe",
+      "topic": "Nature",
+      "date": "2026-12-16",
+      "curated": false
+    },
+    {
+      "id": "b0d5f310335a",
+      "title": "Bhutan certified malaria-free by WHO",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169011",
+      "source": "United Nations",
+      "region": "World",
+      "topic": "Health",
+      "date": "2026-12-16",
+      "curated": false
+    },
+    {
+      "id": "0f124771d298",
+      "title": "England and Wales coast paths link up, opening new routes for walkers",
+      "url": "https://www.gov.uk/government/news/england-and-wales-coast-paths-link-up-opening-new-routes-for-walkers",
+      "source": "Natural England",
+      "region": "Europe",
+      "topic": "Nature",
+      "date": "2026-12-11",
+      "curated": false
+    },
+    {
+      "id": "f5ad7c6f648a",
+      "title": "Lifeline for native crayfish as facility helps expand populations",
+      "url": "https://www.gov.uk/government/news/lifeline-for-native-crayfish-as-facility-helps-expand-populations",
+      "source": "UK Environment Agency",
+      "region": "Europe",
+      "topic": "Nature",
+      "date": "2026-12-03",
+      "curated": false
+    }
+  ]
+}
